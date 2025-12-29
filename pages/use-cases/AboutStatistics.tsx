@@ -126,140 +126,158 @@ export default function AboutStatistics() {
 
         </section>
 
-        <section className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-6 items-start">
-          <div className="space-y-4">
-            <h2 className="text-xl font-semibold">
-              Wahrscheinlichkeit und Statistik – das Zusammenspiel
-            </h2>
+        <section className="space-y-4">
+          <h2 className="text-xl font-semibold">
+            Wahrscheinlichkeit und Statistik – das Zusammenspiel
+          </h2>
 
-            <p className="text-justify hyphens-auto break-words">
-              Einzelne Ereignisse wie Störungen, Nacharbeit oder Rüstabweichungen lassen sich oft nur begrenzt vorhersagen.
-              Ihre Auswirkungen – insbesondere Verzögerungen in der Durchlaufzeit – folgen jedoch statistischen Mustern.
-              Statistik betrachtet daher nicht das einzelne Ereignis, sondern die Häufigkeit, Streuung und Überlagerung 
-              vieler solcher Effekte über den gesamten Prozess hinweg.
-            </p>
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-6 items-start">
 
+            <div className="space-y-3">  
+
+              <p className="text-justify hyphens-auto break-words">
+                Einzelne Ereignisse wie Störungen, Nacharbeit oder Rüstabweichungen lassen sich oft nur begrenzt vorhersagen.
+                Ihre Auswirkungen – insbesondere Verzögerungen in der Durchlaufzeit – folgen jedoch statistischen Mustern.
+                Statistik betrachtet daher nicht das einzelne Ereignis, sondern die Häufigkeit, Streuung und Überlagerung 
+                vieler solcher Effekte über den gesamten Prozess hinweg.
+              </p>
+            </div>
+
+            <aside className="w-full">
+              <LightboxImage
+                src="/images/250414_Erwart_KumuliertVerzögerung_1.png"
+                alt="Kumulierte Erwartung der Verzögerung"
+                caption={<>Abb.&nbsp;1: Kumulierte Erwartung<br/>der Verzögerung</>}
+                className="w-full"
+                thumbWidth={280}
+                thumbHeight={520}
+              />
+
+            </aside>
           </div>
-
-          <aside>
-             <LightboxImage
-              src="/images/250414_Erwart_KumuliertVerzögerung_1.png"
-              alt="Kumulierte Erwartung der Verzögerung"
-              caption={<>Kumulierte Erwartung<br/>der Verzögerung</>}
-              className="w-full"
-            />
-
-          </aside>
         </section>
 
-        <section className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-6 items-start">
-          <div className="space-y-4">
-            <h2 className="text-xl font-semibold">
-              Verkettung der Prozessschritte und Fortpflanzung von Abweichungen
-            </h2>
+        <section className="space-y-4">
 
-            <p className="text-justify hyphens-auto break-words">
-              In mehrstufigen Prozessketten wirken Abweichungen nicht isoliert.
-              Mit jeder zusätzlichen Prozessstufe steigt die Wahrscheinlichkeit, dass mindestens eine Abweichung auftritt
-              und sich auf nachgelagerte Schritte auswirkt.
-              Diese Fortpflanzungseffekte führen dazu, dass selbst scheinbar stabile Einzelprozesse in der Gesamtsicht
-              zu relevanten Verzögerungen beitragen können.
-              Gerade diese Verkettung macht statistische Betrachtungen im Produktionsumfeld notwendig.
-            </p>
-          </div>
+          <h2 className="text-xl font-semibold">
+            Verkettung der Prozessschritte und Fortpflanzung von Abweichungen
+          </h2>
 
-          <aside className="w-full">
-            <figure className="w-full">
-              <button
-                type="button"
-                className="group block w-full cursor-pointer focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#00249C] rounded-lg"
-                onClick={() =>
-                  window.open("/html/netzplan_produktion_3.html", "_blank", "width=1200,height=900")
-                }
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" || e.key === " ") {
-                    window.open("/html/netzplan_produktion_3.html", "_blank", "width=1200,height=900");
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-6 items-start">
+
+            <div className="space-y-3">
+              
+              <p className="text-justify hyphens-auto break-words">
+                In mehrstufigen Prozessketten wirken Abweichungen nicht isoliert.
+                Mit jeder zusätzlichen Prozessstufe steigt die Wahrscheinlichkeit, dass mindestens eine Abweichung auftritt
+                und sich auf nachgelagerte Schritte auswirkt.
+                Diese Fortpflanzungseffekte führen dazu, dass selbst scheinbar stabile Einzelprozesse in der Gesamtsicht
+                zu relevanten Verzögerungen beitragen können.
+                Gerade diese Verkettung macht statistische Betrachtungen im Produktionsumfeld notwendig.
+              </p>
+            </div>
+            <aside className="w-full">
+              <figure className="w-full">
+                <button
+                  type="button"
+                  className="group block w-full cursor-pointer focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#00249C] rounded-lg"
+                  onClick={() =>
+                    window.open("/html/netzplan_produktion_4_DE.html", "_blank", "width=1200,height=900")
                   }
-                }}
-                aria-label="Prozessdiagramm vergrößern"
-                title="Klicken zum Vergrößern"
-              >
-                <div className="border border-gray-300 rounded-lg overflow-hidden shadow-md hover:shadow-lg hover:border-gray-400 transition-all relative">
-                  <Image
-                    src="/images/ProcessNetPlan_0.jpg"
-                    alt="Prozessdiagramm einer verketteten Prozesskette"
-                    width={280}
-                    height={180}
-                    className="w-full h-auto"
-                    sizes="(min-width: 768px) 280px, 100vw"
-                  />
-                  <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all flex items-center justify-center">
-                    <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity bg-black bg-opacity-70 px-4 py-2 rounded-md text-sm font-medium">
-                      Klicken zum Vergrößern
-                    </span>
+                  onKeyDown={(e) => {
+                    if (e.key === "Enter" || e.key === " ") {
+                      window.open("/html/netzplan_produktion_4_DE.html", "_blank", "width=1200,height=900");
+                    }
+                  }}
+                  aria-label="Prozessdiagramm vergrößern"
+                  title="Klicken zum Vergrößern"
+                >
+                  <div className="border border-gray-300 rounded-lg overflow-hidden shadow-md hover:shadow-lg hover:border-gray-400 transition-all relative">
+                    <Image
+                      src="/images/ProcessNetPlan_DE.png"
+                      alt="Prozessdiagramm einer verketteten Prozesskette"
+                      width={280}
+                      height={280}
+                      className="w-full h-auto"
+                      sizes="(min-width: 768px) 280px, 100vw"
+                    />
+                    <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-10 transition-all flex items-center justify-center">
+                      <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity bg-black bg-opacity-70 px-4 py-2 rounded-md text-sm font-medium">
+                        Klicken zum Vergrößern
+                      </span>
+                    </div>
                   </div>
-                </div>
-              </button>
+                </button>
 
-              <figcaption className="text-center text-sm mt-1">
-                Prozessdiagramm (interaktive Ansicht)
-              </figcaption>
-            </figure>
-          </aside>
+                <figcaption className="text-center text-sm mt-1">
+                  Abb.&nbsp;2: Prozessdiagramm (interaktive Ansicht)
+                </figcaption>
+              </figure>
+            </aside>
+          </div>
         </section>
 
 
-        <section className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-6 items-start">
-          <div className="space-y-4">
-            <h2 className="text-xl font-semibold">
-              Komplexität greifbar machen
-              </h2>
+        <section className="space-y-4">
+          <h2 className="text-xl font-semibold">
+            Komplexität greifbar machen
+          </h2>
 
-            <p className="text-justify hyphens-auto break-words">
-                Einzelne Prozessschritte erscheinen für sich genommen oft überschaubar.
-                In ihrer Verknüpfung entsteht jedoch ein hochkomplexes System mit zahlreichen Wechselwirkungen.
-                Statistische Modelle ermöglichen es, diese Komplexität zu strukturieren, indem sie die zugrunde 
-                liegende Variabilität über Verteilungen abbilden und damit interpretierbar machen.
-            </p>
-          </div>
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-6 items-start">
+
+            <div className="space-y-3">
+
+              <p className="text-justify hyphens-auto break-words">
+                  Einzelne Prozessschritte erscheinen für sich genommen oft überschaubar.
+                  In ihrer Verknüpfung entsteht jedoch ein hochkomplexes System mit zahlreichen Wechselwirkungen.
+                  Statistische Modelle ermöglichen es, diese Komplexität zu strukturieren, indem sie die zugrunde 
+                  liegende Variabilität über Verteilungen abbilden und damit interpretierbar machen.
+              </p>
+            </div>
 
             <aside>
               <LightboxImage
               src="/images/Netzdiagramm_Komplexität.png"
               alt="Netzdiagramm"
-              caption={<>Netzdiagramm<br/>Komplexität</>}
+              caption={<>Abb.&nbsp;3: Netzdiagramm<br/>Komplexität</>}
               className="w-full"
-            />
+              />
 
-          </aside>
+            </aside>
+          </div>
         </section>
 
-        <section className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-6 items-start">
-          <div className="space-y-4">
-            <h2 className="text-xl font-semibold">
-              Planungsabweichungen erklären
-              </h2>
+        <section className="space-y-4">
+          <h2 className="text-xl font-semibold">
+            Planungsabweichungen erklären
+          </h2>
 
-         
-            <p className="text-justify hyphens-auto break-words">
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_280px] gap-6 items-start">
+
+            <div className="space-y-3">
+              
+              <p className="text-justify hyphens-auto break-words">
                 Warum weicht ein Produktionsplan von der Realität ab?
                 Datenbasierte statistische Analysen zeigen, dass Abweichungen häufig nicht rein zufällig auftreten, 
                 sondern aus Wahrscheinlichkeiten, Abhängigkeiten und dem gewählten Planungshorizont resultieren.
                 Diese Transparenz unterstützt eine fundierte Priorisierung, stabilisiert Planungsentscheidungen 
                 und verbessert die Termintreue.
-            </p>
+              </p>
 
+            </div>
+
+            <aside>
+              <LightboxImage
+                src="/images/250414_WahrschAbwPlanungshorizont.png"
+                alt="Planungsabweichungen begründen"
+                caption={<>Abb.&nbsp;4: Der Einfluss<br/>des Planungshorizonts</>}
+                className="w-full"
+              />
+          
+            </aside>
           </div>
-          <aside>
-            <LightboxImage
-              src="/images/250414_WahrschAbwPlanungshorizont.png"
-              alt="Planungsabweichungen begründen"
-              caption={<>Der Einfluss<br/>des Planungshorizonts</>}
-              className="w-full"
-            />
-        
-          </aside>
         </section>
+
 
         <section className="space-y-6">
           <h2 className="text-xl font-semibold">Verteilungen im Produktionskontext</h2>
@@ -274,7 +292,7 @@ export default function AboutStatistics() {
               <LightboxImage
                 src="/images/Normalverteilung.png"
                 alt="Normalverteilung"
-                caption={<>Abb.&nbsp;X(a): Normalverteilung</>}
+                caption={<>Abb.&nbsp;5(a): Normalverteilung</>}
                 className="w-full"
                 thumbWidth={360}
                 thumbHeight={240}
@@ -288,7 +306,7 @@ export default function AboutStatistics() {
               <LightboxImage
                 src="/images/Lognormverteilung.png"
                 alt="Lognormalverteilung"
-                caption={<>Abb.&nbsp;X(b): Lognormalverteilung</>}
+                caption={<>Abb.&nbsp;5(b): Lognormalverteilung</>}
                 className="w-full"
                 thumbWidth={360}
                 thumbHeight={240}
@@ -302,7 +320,7 @@ export default function AboutStatistics() {
               <LightboxImage
                 src="/images/Weibullverteilung.png"
                 alt="Weibull-Verteilung"
-                caption={<>Abb.&nbsp;X(c): Weibull-Verteilung</>}
+                caption={<>Abb.&nbsp;5(c): Weibull-Verteilung</>}
                 className="w-full"
                 thumbWidth={360}
                 thumbHeight={240}
@@ -338,7 +356,7 @@ export default function AboutStatistics() {
           <LightboxImage
             src="/images/MontCarloSim_1.png"
             alt="Monte-Carlo-Simulation: Verteilungen, Stichproben und resultierende Bandbreiten"
-            caption={<>Abb.&nbsp;X: Monte-Carlo-Simulation zur Quantifizierung von Unsicherheiten entlang einer Prozesskette</>}
+            caption={<>Abb.&nbsp;6: Monte-Carlo-Simulation zur Quantifizierung von Unsicherheiten entlang einer Prozesskette</>}
             className="w-full"
             thumbWidth={960}
             thumbHeight={540}
