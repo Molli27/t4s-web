@@ -1,7 +1,7 @@
 {
-  "commit": "688df11",
+  "commit": "3faa8b5",
   "branch": "main",
-  "timestamp": "2025-12-29T08:33:19.127623Z",
+  "timestamp": "2026-12-08T10:52:02.583021Z",
   "changed_files": [
     ".vscode/settings.json",
     "CHATGPT_CONTEXT.md",
@@ -24,6 +24,7 @@
     "pages/use-cases/ProduktionsCase_backup.tsx",
     "pages/use-cases/Services_PlanningCase.tsx",
     "public/chatgpt-status.json",
+    "public/html/netzplan_produktion_4_DE.html",
     "\"public/images/250414_Erwart_KumuliertVerz\\303\\266gerung_1.png\"",
     "public/images/250414_WahrschAbwPlanungshorizont.png",
     "public/images/Dashboard_UX_Card_A_a.png",
@@ -36,6 +37,7 @@
     "\"public/images/Netzdiagramm_Komplexit\\303\\244t.png\"",
     "public/images/Normalverteilung.png",
     "public/images/PriorityInsights_b.png",
+    "public/images/ProcessNetPlan_DE.png",
     "public/images/StatistikDiagramme.png",
     "public/images/StatistikDiagramme_1.png",
     "public/images/Weibullverteilung.png",
