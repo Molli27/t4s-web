@@ -1,5 +1,4 @@
 import Head from "next/head";
-import { Geist, Geist_Mono } from "next/font/google";
 import Navbar from "../components/Navbar";
 import Header from "../components/Header";
 import Intro from "../components/Intro";
@@ -10,16 +9,6 @@ import Stories from "../components/stories";
 import TechApproach from "../components/TechApproach";
 import Footer from "../components/Footer";
 import Contact from "../components/Contact";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 {/* SEO optimisation */}
 <Head>

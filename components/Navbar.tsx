@@ -1,5 +1,4 @@
-import { useState, useEffect } from "react";
-import Link from "next/link";
+import { useState } from "react";
 import Image from "next/image";
 import { Menu, X } from "lucide-react"; // optional: install lucide-react icons
 

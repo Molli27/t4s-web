@@ -155,7 +155,7 @@ const Services: React.FC = () => {
           <h2 className="text-xl font-bold">Leistung</h2>
           <p className="hyphens-auto break-words">
             Die Leistungen sind modular aufgebaut – von der Analyse über die Implementierung bis hin zur laufenden Nutzung. Sie
-            bezahlen nur, was Sie tatsächlich nutzen – die Systemnutzung erfolgt im monatlichen "Pay‑per‑Use"‑Modell.
+            bezahlen nur, was Sie tatsächlich nutzen – die Systemnutzung erfolgt im monatlichen &quot;Pay‑per‑Use&quot;‑Modell.
           </p>
           <ul className="list-disc list-outside pl-6 space-y-1">
             <li>
