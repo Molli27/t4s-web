@@ -1,8 +1,9 @@
 {
-  "commit": "8bc7d35",
+  "commit": "978f714",
   "branch": "main",
-  "timestamp": "2026-12-11T15:32:50.410289Z",
+  "timestamp": "2026-12-14T15:11:48.632440Z",
   "changed_files": [
+    ".gitignore",
     ".vscode/settings.json",
     "AGENTS.md",
     "SECURITY.md",
@@ -48,11 +49,7 @@
     "public/images/StatistikDiagramme_1.png",
     "public/images/Weibullverteilung.png",
     "public/images/t4s_DashboardAnim_poster.jpg",
-    "public/images/t4s_animation4web_poster.jpg",
-    "public/images/t4s_concept_pictogram.png",
     "public/videos/t4s_DashboardAnim4website_f2.mp4",
-    "public/videos/t4s_animation4web_720p.mp4",
-    "public/videos/t4s_animation4web_mobile.mp4",
     "t4s-web_js.code-workspace",
     "tsconfig.json"
   ],
